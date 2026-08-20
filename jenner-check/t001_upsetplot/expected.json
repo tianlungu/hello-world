@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-20T13:52:00Z",
+  "_captured_run_id": "r_c9a88c15a99e4310aac9df0f4421f6c8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote intersection_size (10 rows, 3 columns).",
+    "NOTE: Wrote covar_set_size (4 rows, 2 columns).",
+    "NOTE: Wrote sets (20 rows, 3 columns).",
+    "NOTE: Wrote matrix (20 rows, 4 columns).",
+    "NOTE: Wrote plotdata (20 rows, 9 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
