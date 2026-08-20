@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_upsetplot",
+  "source_file": "upsetplot.sas",
+  "source_blob_sha": "43345947467f89620849c6f52a171ca36cb154ae",
+  "source_commit": "d53270afbbd74030dee54c146012c66d80cc941a",
+  "notes": "UpSet plot built from scratch via PROC TEMPLATE (GTL statgraph) + PROC SGRENDER, showing intersection sizes across 5 sets and 4 covariates for a Treatment/Placebo comparison. All analysis data is inline (hardcoded DATA step output statements) in the original script - no external file or libname dependency. Only edit: the author's hardcoded %let out=/pubdata/batch_job/tianlungu; output path was redirected to a bundle-relative './' so the ODS RTF destination resolves inside the sandbox. All plotting logic, GTL template code, and data are byte-identical to the source."
+}
